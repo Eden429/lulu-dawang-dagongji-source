@@ -20,6 +20,14 @@
       "tintColor": "#0061FE",
       "versions": [
         {
+          "version": "1.2.4",
+          "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.4.ipa",
+          "size": 1709767,
+          "minOSVersion": "17.0",
+          "localizedDescription": "1.2.4：稍后提醒挪到我的、小组件标题今天剩余关系同字号、大号跟看板、顶部蓝框不跟滑、横滑锁上下。"
+        },
+        {
           "version": "1.2.3",
           "date": "2026-12-22",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.3.ipa",
@@ -52,7 +60,7 @@
           "localizedDescription": "1.2.0：新增闹钟页，按班次自动开关AB闹钟；小组件对齐看板。"
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.1.5.ipa",
           "localizedDescription": "1.1.5：小组件整体居中、关系文案两行无点；主界面周卡片关系文案两行，顶部不动。",
           "minOSVersion": "17.0",
