@@ -20,7 +20,14 @@
       "tintColor": "#0061FE",
       "versions": [
         {
-          "buildVersion": "2",
+          "date": "2026-12-22",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/LuluDawangDagongji-1.1.1.ipa",
+          "localizedDescription": "1.1.1：小组件直接读日历、去掉内圈边框、边框改细、代班账点行展开防误触、首页顶部对齐看板并恢复今天的班次。",
+          "minOSVersion": "17.0",
+          "size": 1503605,
+          "version": "1.1.1"
+        },
+        {
           "date": "2026-12-22",
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/LuluDawangDagongji-1.1.ipa",
           "localizedDescription": "1.1：主界面和看板对齐、轮换表外圈边框、新增代班账、去掉一句话添加和手动新增、分享图提速、小组件数据修复、全部拼音命名。",
@@ -29,7 +36,6 @@
           "version": "1.1"
         },
         {
-          "buildVersion": "1",
           "date": "2026-12-19",
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/LuluDawangDagongji-1.0.ipa",
           "localizedDescription": "当前版本。",
