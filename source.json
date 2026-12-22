@@ -20,6 +20,14 @@
       "tintColor": "#0061FE",
       "versions": [
         {
+          "version": "1.2.6",
+          "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.6.ipa",
+          "size": 1708712,
+          "minOSVersion": "17.0",
+          "localizedDescription": "1.2.6：顶部药丸文字对齐。"
+        },
+        {
           "version": "1.2.5",
           "date": "2026-12-22",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.5.ipa",
