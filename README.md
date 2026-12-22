@@ -5,5 +5,5 @@
 SideStore 里添加源：
 
 ```
-https://raw.githubusercontent.com/Eden429/lulu-schedule-source/main/source.json
+https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/source.json
 ```
