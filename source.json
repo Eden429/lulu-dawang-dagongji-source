@@ -20,6 +20,14 @@
       "tintColor": "#0061FE",
       "versions": [
         {
+          "version": "1.2.5",
+          "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.5.ipa",
+          "size": 1707744,
+          "minOSVersion": "17.0",
+          "localizedDescription": "1.2.5：小组件关系字体统一、居中。"
+        },
+        {
           "version": "1.2.4",
           "date": "2026-12-22",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.4.ipa",
