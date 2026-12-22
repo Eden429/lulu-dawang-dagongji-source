@@ -19,7 +19,22 @@
       "subtitle": "26号教室排班",
       "tintColor": "#0061FE",
       "versions": [
-        {"version":"1.2.7","date":"2026-12-22","downloadURL":"https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.7.ipa","size":1715139,"minOSVersion":"17.0","localizedDescription":"1.2.7：后台自动刷新（关着时系统唤醒读日历同步班次/代班账/闹钟）；小组件今天剩余包含代班-，不再错显后面几天的班。"},
+        {
+          "version": "1.2.8",
+          "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.8.ipa",
+          "size": 2420666,
+          "minOSVersion": "17.0",
+          "localizedDescription": "1.2.8：15遍自查功能修复汇总。代班账基准改为休假前、休假8班全记、结清自动移除、全清零基准日期自动更新；统计按年（可看上一年，月份可切换）；检查更新直比仓库最新版；闹钟组默认折叠、关闹钟通知写已关闭；震动只在动作成功时一次；大号小组件今天+明天共4行；本周/流水标题补图标；同步防残缺、防重复记账，备份/权限/后台刷新多处修复。排版字体未改。"
+        },
+        {
+          "version": "1.2.7",
+          "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.7.ipa",
+          "size": 1715139,
+          "minOSVersion": "17.0",
+          "localizedDescription": "1.2.7：后台自动刷新（关着时系统唤醒读日历同步班次/代班账/闹钟）；小组件今天剩余包含代班-，不再错显后面几天的班。"
+        },
         {
           "version": "1.2.6",
           "date": "2026-12-22",
