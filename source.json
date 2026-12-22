@@ -21,6 +21,14 @@
       "versions": [
         {
           "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.1.3.ipa",
+          "localizedDescription": "1.1.3：中号小组件左栏两行居中、适配名字字数和班次类型、右边距与左边一致。",
+          "minOSVersion": "17.0",
+          "size": 1528354,
+          "version": "1.1.3"
+        },
+        {
+          "date": "2026-12-22",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.1.2.ipa",
           "localizedDescription": "1.1.2：小组件排版对齐看板（中号左右分栏）、代班账颜色与代班+/代班-一致、两张分享图风格统一且每天边框清晰。",
           "minOSVersion": "17.0",
