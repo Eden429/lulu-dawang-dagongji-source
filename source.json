@@ -28,7 +28,7 @@
           "localizedDescription": "1.2.0：新增闹钟页，按班次自动开关AB闹钟；小组件对齐看板。"
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-22",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.1.5.ipa",
           "localizedDescription": "1.1.5：小组件整体居中、关系文案两行无点；主界面周卡片关系文案两行，顶部不动。",
           "minOSVersion": "17.0",
