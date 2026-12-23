@@ -22,8 +22,8 @@
         {
           "version": "1.2.10",
           "date": "2026-12-22",
-          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.10.ipa",
-          "size": 2421254,
+          "downloadURL": "https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/LuluDawangDagongji-1.2.10.ipa",
+          "size": 2421257,
           "minOSVersion": "17.0",
           "localizedDescription": "下一班含代班-正常显示；还有X班只数当天剩余；今天标今天。"
         },
