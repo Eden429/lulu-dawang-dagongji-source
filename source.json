@@ -20,6 +20,14 @@
       "tintColor": "#0061FE",
       "versions": [
         {
+          "version": "1.2.13",
+          "date": "2026-12-22",
+          "downloadURL": "https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/LuluDawangDagongji-1.2.13.ipa",
+          "size": 2422127,
+          "minOSVersion": "17.0",
+          "localizedDescription": "同步按钮恢复原样，转速恒定完成停转。"
+        },
+        {
           "version": "1.2.12",
           "date": "2026-12-22",
           "downloadURL": "https://raw.githubusercontent.com/Eden429/lulu-dawang-dagongji-source/main/LuluDawangDagongji-1.2.12.ipa",
