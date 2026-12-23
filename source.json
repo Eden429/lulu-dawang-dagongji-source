@@ -20,6 +20,14 @@
       "tintColor": "#0061FE",
       "versions": [
         {
+          "version": "1.2.9",
+          "date": "2026-12-22",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.9.ipa",
+          "size": 2421964,
+          "minOSVersion": "17.0",
+          "localizedDescription": "1.2.9：修代班账误报损坏（旧账本日期口径兼容，完整迁移不跳记录）；流水全部清空，只留起始基准五人余额，之后新增代班从空流水记；顶部蓝卡已结束班次整行变灰，去掉已结束药丸。"
+        },
+        {
           "version": "1.2.8",
           "date": "2026-12-22",
           "downloadURL": "https://cdn.jsdelivr.net/gh/Eden429/lulu-dawang-dagongji-source@main/LuluDawangDagongji-1.2.8.ipa",
